@@ -1,0 +1,7 @@
+Ahmed Saeed Dahy Hassan: blogpost, blogpost details page
+Fares Yasser Sayed: admin dashboard page
+Amr Emad El-Din Youssef: categories, categories details page
+Ziad Tamer Hassan: prouduct list ,product details page
+Ahmed Amir Masoud: Login, home page 
+
+Routing : All
