@@ -1,0 +1,32 @@
+main section {
+  float: left;
+  width: 70%;
+  padding: 0 25px;
+}
+main ul {
+  margin: 15px 0 15px 40px;
+}
+.img-container img {
+  width: 340px;
+  border: 5px solid #cdcdcc;
+  outline: 2px solid white;
+  margin: 0 20px;
+}
+
+main aside {
+  float: right;
+  width: 30%;
+  padding: 0 25px;
+}
+main aside h3 {
+  color: red;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin: 25px 0;
+}
+main aside h3 span {
+  color: #1e90ff;
+}
+main aside p {
+  text-align: justify;
+}

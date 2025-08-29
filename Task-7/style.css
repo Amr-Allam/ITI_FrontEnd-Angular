@@ -1,0 +1,63 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  text-align: center;
+  padding: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+button {
+  cursor: pointer;
+}
+
+.container {
+  margin-top: 40px;
+  width: 400px;
+  margin: 40px auto;
+}
+
+audio {
+  display: block;
+  width: 100%;
+}
+audio::-webkit-media-controls-mute-button,
+audio::-webkit-media-controls-current-time-display,
+audio::-webkit-media-controls-time-remaining-display {
+  display: none;
+}
+audio::-webkit-media-controls-panel {
+  background-color: transparent;
+  padding: 0;
+  transform: translateX(20px);
+}
+
+.custom-controls {
+  background-color: #b03d0a;
+  margin: 5px 0;
+  padding: 5px 0;
+}
+.custom-controls button {
+  padding: 5px;
+  border: 1px solid #00000080;
+}
+
+.music-samples {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  gap: 5px;
+}
+.music-samples .sample {
+  padding: 5px;
+  background-color: #e1e1e1;
+  border: 1px solid #00000080;
+}
+
+audio,
+.music-samples {
+  background-color: #f4f4f4;
+  border: 1px solid black;
+}

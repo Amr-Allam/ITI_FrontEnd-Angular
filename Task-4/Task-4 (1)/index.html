@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task-4 (1)</title>
+  </head>
+  <body>
+    <h1>Task-4 (1)</h1>
+    <script>
+      console.log("--------- Internal Script (Before External) ---------");
+      console.log(number1);
+    </script>
+    <!-- External Script -->
+    <script src="script.js"></script>
+    <script>
+      console.log("--------- Internal Script (After External) ---------");
+      console.log("Internal JavaScript Tag");
+      console.log("number1:", number1);
+
+      console.log("number1 + number2:", number1 + number2);
+      console.log("number1 + numbers:", number1 + numbers);
+      console.log("flag + number2:", flag + number2);
+      console.log("firstName + flag:", firstName + flag);
+      console.log("number1 + firstName:", number1 + firstName);
+      console.log("number1 * flag:", number1 * flag);
+      console.log("number1 / lastName:", number1 / lastName);
+      console.log(`${firstName}, ${middleName}, ${lastName}`);
+
+      for (let i = 0; i < numbers.length; i++) {
+        console.log(i);
+        console.log("Multiplied", i * 5);
+
+        if (i * 5 > 20) {
+          console.log("20 <", i * 5);
+        }
+      }
+    </script>
+  </body>
+</html>

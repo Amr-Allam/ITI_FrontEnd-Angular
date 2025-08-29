@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task-2</title>
+  </head>
+  <body>
+    <table border="2" cellspacing="0">
+      <thead>
+        <th colspan="6">Time Table</th>
+      </thead>
+      <tr>
+        <th rowspan="6">Hours</th>
+        <th>Mon</th>
+        <th>Tue</th>
+        <th>Wed</th>
+        <th>Thu</th>
+        <th>Fri</th>
+      </tr>
+      <tr>
+        <td>Math</td>
+        <td>Science</td>
+        <td>Math</td>
+        <td>Science</td>
+        <td>Arts</td>
+      </tr>
+      <tr>
+        <td>Math</td>
+        <td>Science</td>
+        <td>Math</td>
+        <td>Science</td>
+        <td>Arts</td>
+      </tr>
+      <tr>
+        <th colspan="5">Lunch</th>
+      </tr>
+      <tr>
+        <td>Math</td>
+        <td>Science</td>
+        <td>Math</td>
+        <th rowspan="2" colspan="2">Project</th>
+      </tr>
+      <tr>
+        <td>Math</td>
+        <td>Science</td>
+        <td>Math</td>
+      </tr>
+    </table>
+    <hr />
+    <h1>Registration Form</h1>
+    <p>Please fill out this form with the required information</p>
+    <form action="/" method="post">
+      <label for="first-name">Enter Your First Name</label>
+      <br />
+      <input type="text" name="first-name" id="first-name" required />
+      <br />
+      <label for="last-name">Enter Your Last Name</label>
+      <br />
+      <input type="text" name="last-name" id="last-name" />
+      <br />
+      <label for="email">Enter Your Email</label>
+      <br />
+      <input type="email" name="email" id="email" required />
+      <br />
+      <label for="password">Create a New Password</label>
+      <br />
+      <input type="password" name="password" id="password" required />
+      <hr />
+      <p>Account type (required)</p>
+      <input type="radio" name="account-type" id="personal" required />
+      <label for="personal">Personal</label>
+      <br />
+      <input type="radio" name="account-type" id="business" />
+      <label for="business">Business</label>
+      <hr />
+      <label for="file">Upload a profile picture</label>
+      <br />
+      <input type="file" name="file" id="file" />
+      <br />
+      <label for="age">Input your age (years)</label>
+      <br />
+      <input type="number" name="age" id="age" required />
+      <br />
+      <label for="how">How did you hear about us?</label>
+      <br />
+      <select name="how" id="how">
+        <option disabled hidden selected>(Select one)</option>
+        <option value="fb">Facebook</option>
+        <option value="inst">Instagram</option>
+        <option value="other">Other</option>
+      </select>
+      <br />
+      <label for="bio">Provide a bio:</label>
+      <br />
+      <textarea name="bio" id="bio" cols="50" rows="3"></textarea>
+      <br />
+      <input type="checkbox" id="terms" required/>
+      <label for="terms">I accept the <a href="#">terms and conditions<a></label>
+        <br>
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
