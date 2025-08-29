@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+app-desserts {
+  max-width: 790px;
+}
+
+app-cart {
+  width: 400px;
+  height: fit-content;
+  padding: 20px;
+  border-radius: 7px;
+  text-align: center;
+  background-color: var(--secondary-background);
+  font-weight: 700;
+}
+
+@media (max-width: 1240px) {
+  app-desserts {
+    max-width: 520px;
+  }
+}
+@media (max-width: 970px) {
+  app-desserts {
+    max-width: 300px;
+  }
+}
+@media (max-width: 670px) {
+  .container {
+    flex-flow: wrap;
+  }
+}

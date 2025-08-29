@@ -1,0 +1,34 @@
+<div class="order-confirmed hidden">
+  <header>
+    <img src="assets/images/icon-order-confirmed.svg" alt="confirmed" />
+    <h2>Order Confirmed</h2>
+    <p>We hope you enjoy your food!</p>
+  </header>
+  <div class="orders">
+    <div class="orders-container confirm-orders-container">
+      <div *ngFor="let item of cartItems" class="order">
+        <img [src]="item.product.image?.desktop" alt="product" />
+        <div class="order-info">
+          <p class="order-name">{{ item.product.name }}</p>
+          <p>
+            <span class="order-counter">{{ item.quantity }}x</span>
+            <span class="order-price-each"
+              >&#64; ${{ item.product.price.toFixed(2) }}</span
+            >
+          </p>
+        </div>
+        <span class="order-price"
+          >${{ (item.product.price * item.quantity).toFixed(2) }}</span
+        >
+      </div>
+    </div>
+    <div class="order-total">
+      <p class="order-total-label">Order Total</p>
+      <p class="order-total-price">${{ totalOrderPrice.toFixed(2) }}</p>
+    </div>
+  </div>
+  <button class="btn-new-order btn-order" (click)="resetOrder()">
+    Start New Order
+  </button>
+</div>
+<div class="overlay hidden"></div>

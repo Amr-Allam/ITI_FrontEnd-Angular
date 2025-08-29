@@ -1,0 +1,8 @@
+<main class="container">
+  <app-desserts></app-desserts>
+  <app-cart></app-cart>
+  <app-orders-confirmed
+    *ngIf="isConfirmedVisible"
+    (orderReset)="handleOrderReset()"
+  ></app-orders-confirmed>
+</main>

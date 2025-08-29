@@ -1,0 +1,40 @@
+<h2>Your Cart ({{ totalQuantity }})</h2>
+
+<div *ngIf="cartItems.length === 0" class="empty-cart">
+  <img src="assets/images/illustration-empty-cart.svg" alt="empty-cart" />
+  <p>Your added items will appear here</p>
+</div>
+
+<div class="orders-container cart-orders-container">
+  <div *ngFor="let item of cartItems" class="order" [attr.id]="item.product.id">
+    <div class="order-info">
+      <p class="order-name">{{ item.product.name }}</p>
+      <p>
+        <span class="order-counter">{{ item.quantity }}x</span>
+        <span class="order-price-each"
+          >&#64; ${{ item.product.price.toFixed(2) }}</span
+        >
+        <span class="order-price"
+          >${{ (item.product.price * item.quantity).toFixed(2) }}</span
+        >
+      </p>
+    </div>
+    <button class="btn-order-remove" (click)="removeFromCart(item.product)">
+      ⨯
+    </button>
+  </div>
+</div>
+
+<div *ngIf="cartItems.length > 0" class="order-confirm">
+  <div class="order-total">
+    <p class="order-total-label">Order Total</p>
+    <p class="order-total-price">${{ totalPrice.toFixed(2) }}</p>
+  </div>
+  <div class="carbon-neutral">
+    <img src="assets/images/icon-carbon-neutral.svg" alt="carbon-neutral" />This
+    is a <span>carbon-neutral</span> delivery
+  </div>
+  <button class="btn-confirm-order btn-order" (click)="confirmOrder()">
+    Confirm Order
+  </button>
+</div>

@@ -1,0 +1,33 @@
+<h1>Desserts</h1>
+<div class="product-container">
+  <div class="product" *ngFor="let product of products" [attr.id]="product.id">
+    <img [src]="product.image?.desktop" alt="product" />
+    <p class="category">{{ product.category }}</p>
+    <p class="name">{{ product.name }}</p>
+    <p class="price">${{ product.price.toFixed(2) }}</p>
+
+    <ng-container *ngIf="isInCart(product); else addToCartContent">
+      <button
+        class="btn-add-to-cart"
+        [ngClass]="{ 'btn-add-to-cart-clicked': clicked[product.id] }"
+      >
+        <button class="decrement" (click)="decrement(product)">&#8722;</button>
+        <span class="counter">{{ getProductCount(product) }}</span>
+        <button class="increment" (click)="increment(product)">+</button>
+      </button>
+    </ng-container>
+
+    <ng-template #addToCartContent>
+      <button
+        class="btn-add-to-cart"
+        (mouseenter)="setHover(product.id, true)"
+        (mouseleave)="setHover(product.id, false)"
+        [ngClass]="{ 'btn-add-to-cart-hover': hovered[product.id] }"
+        (click)="onAddToCart(product, $event)"
+      >
+        <img src="../../assets/images/icon-add-to-cart.svg" alt="cart" />
+        Add to Cart
+      </button>
+    </ng-template>
+  </div>
+</div>

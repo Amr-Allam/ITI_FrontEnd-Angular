@@ -1,0 +1,114 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap");
+
+:root {
+  --Red: hsl(14, 86%, 42%);
+
+  --main-background: hsl(20, 50%, 98%);
+  --secondary-background: #ffffff;
+  --Rose300: hsl(14, 25%, 72%);
+  --Rose400: hsl(7, 20%, 60%);
+  --Rose500: hsl(12, 20%, 44%);
+  --Rose900: hsl(14, 65%, 9%);
+
+  --main-transition: all 0.3s;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Red Hat Text", system-ui;
+  padding: 70px 40px;
+  background-color: var(--main-background);
+  position: relative;
+}
+::-webkit-scrollbar {
+  width: 7.5px;
+}
+.orders-container::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--Red);
+}
+button {
+  cursor: pointer;
+  outline: none;
+  transition: var(--main-transition);
+  -webkit-tap-highlight-color: transparent;
+}
+:focus-visible {
+  outline: 1px solid black;
+}
+
+/* For both orders-container --------------------------------------*/
+.orders-container .order {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  border-bottom: 1px solid #0000001f;
+  padding: 20px 0 10px;
+}
+.orders-container .order:first-child {
+  padding: 0 0 10px;
+}
+.orders-container .order-info p {
+  text-align: left;
+  margin-bottom: 10px;
+  color: var(--Rose900);
+}
+.orders-container .order-counter {
+  color: var(--Red);
+}
+.orders-container .order-price-each {
+  color: var(--Rose300);
+  font-weight: 500;
+}
+.orders-container .order-price {
+  color: var(--Rose400);
+}
+.orders-container .order-info span {
+  margin-right: 10px;
+}
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+}
+.order-total .order-total-label {
+  font-weight: 600;
+  color: hsl(12 20% 37% / 1);
+}
+.order-total .order-total-price {
+  font-size: 28px;
+  color: var(--Rose900);
+}
+.btn-order {
+  width: 100%;
+  margin-top: 25px;
+  padding: 20px 0;
+  font-size: 17px;
+  font-weight: 500;
+  background-color: var(--Red);
+  color: var(--secondary-background);
+  border: none;
+  border-radius: 30px;
+}
+.btn-order:hover {
+  background-color: hsl(14 86% 31% / 1);
+}
+.btn-order:active {
+  background-color: var(--Red);
+}
+
+@media (max-width: 670px) {
+  body {
+    padding: 20px 20px 0;
+  }
+}
